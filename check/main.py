@@ -1,7 +1,8 @@
 from fastapi import FastAPI
 from fastapi import FastAPI
-from schemas import PredictRequest, PredictResponse
-from model import predict_price
+from check.schemas import PredictRequest, PredictResponse
+from check.model import predict_price
+
 
 
 
